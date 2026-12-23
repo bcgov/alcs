@@ -70,6 +70,9 @@ export enum DOCUMENT_SOURCE {
   COMPLAINANT = 'Complainant',
   PROPERTY_OWNER = 'Property Owner',
   TENANT = 'Tenant',
+
+  // C&E Correspondence only
+  ALLEGEDLY_RESPONSIBLE_PARTY = 'Allegedly Responsible Party',
 }
 
 export const DEFAULT_DOCUMENT_SOURCES = [
