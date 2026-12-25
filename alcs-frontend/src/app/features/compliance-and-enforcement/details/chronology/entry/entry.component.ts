@@ -27,7 +27,7 @@ import {
   DocumentUploadDialogData,
   DocumentUploadDialogOptions,
 } from '../../../../../shared/document-upload-dialog/document-upload-dialog.interface';
-import { DOCUMENT_TYPE } from '../../../../../shared/document/document.dto';
+import { DEFAULT_DOCUMENT_SOURCES, DOCUMENT_SOURCE, DOCUMENT_TYPE } from '../../../../../shared/document/document.dto';
 import { C_E_AUTOSAVE_DEBOUNCE_MS } from '../../../constants';
 
 @Component({
@@ -520,6 +520,7 @@ export class ComplianceAndEnforcementChronologyEntryComponent implements OnInit,
         fileId: this.fileNumber,
         section: this.section,
         existingDocument: document,
+        allowedDocumentSources: [...DEFAULT_DOCUMENT_SOURCES, DOCUMENT_SOURCE.ALLEGEDLY_RESPONSIBLE_PARTY]
       },
       ...optionOverrides,
     };
