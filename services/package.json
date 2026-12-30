@@ -102,7 +102,7 @@
     "memfs": "^4.80.1",
     "prettier": "^3.10.3",
     "supertest": "^6.3.4",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "ts-loader": "^9.6.2",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
