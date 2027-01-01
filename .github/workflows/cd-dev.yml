@@ -7,6 +7,9 @@ jobs:
   build:
     uses: ./.github/workflows/build.yml
     secrets: inherit
+    permissions:
+      contents: read
+      packages: write
   deploy-dev:
     needs: build
     uses: ./.github/workflows/deploy.yml
@@ -16,6 +19,9 @@ jobs:
   create-deployment-pr:
     name: Create Deployment PR
     runs-on: ubuntu-22.04
+    permissions:
+      contents: read
+      pull-requests: write
     steps:
       - uses: actions/checkout@v3
         with:
